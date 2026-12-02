@@ -95,10 +95,6 @@ Ask participants who did not finish the home assignment, or whose repo got messy
 
 > 🆘 red ✅ green stickers
 
-Let's add a tag to remember this is where we started working on day 2
-```console
-git tag -a day2 -m "Start of day2"
-```
 
 ## 9:55 - Introduction to branches - 10' - CATA
 
