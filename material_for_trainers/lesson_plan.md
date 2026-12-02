@@ -95,6 +95,11 @@ Ask participants who did not finish the home assignment, or whose repo got messy
 
 > 🆘 red ✅ green stickers
 
+Let's add a tag to remember this is where we started working on day 2
+```console
+git tag -a day2 -m "Start of day2"
+```
+
 ## 9:55 - Introduction to branches - 10' - CATA
 
 🎥 Use [slides](https://tud365.sharepoint.com/:p:/r/sites/ResearchDataServices/Gedeelde%20documenten/Training/Research_Software_Training/lesson_plans/resources/Intermediate%20version%20control%20with%20Git.pptx?d=w33d15b9f24e94794aaa7624d5b908dd3&csf=1&web=1&e=rgIzM0)
