@@ -6,11 +6,16 @@
 - Clear the `material_for_participants/command.log` file
 - Make an [edu.nl](https://edu.nl/) link to point to `material_for_participants` folder of the new branch
 
+## Prepare de vevox
+- Ask @catactg for a duplicate of the vevox material and share it with you
+- You will display the vevox meeting id during the workshop so that participants can join
 
 ## `Links` document
 - Update the `links.md` file with any links participants will need.
 - Currently we are using good-old pen and paper for roll call. So the current file does not need updating per workshop run.
 - [OPTIONAL] If you have a feedback survey for this workshop, paste the link in `links.md`
+
+
 
 ## Slides
 - Update the [slides](https://tud365.sharepoint.com/:p:/r/sites/ResearchDataServices/Gedeelde%20documenten/Training/Research_Software_Training/lesson_plans/resources/branching%20and%20merging%20with%20git.pptx?d=w33d15b9f24e94794aaa7624d5b908dd3&csf=1&web=1&e=rmUzca)

@@ -31,6 +31,11 @@ Open another tab in the `hidden terminal`, `cd` to `<local-repo-directory>` and 
 gitautopush --sleep 10 .
 ```
 
+#### Open vevox
+- Open vevox in different browser tab [TuDelft Vevox](https://tudelft.vevox.com/#/meetings)
+- Open `Branching and merging with Git`
+- Present and keep it open for later
+
 #### Open slides
 
 Slides work better if you open them in your device: [slides](https://tud365.sharepoint.com/:p:/r/sites/ResearchDataServices/Gedeelde%20documenten/Training/Research_Software_Training/lesson_plans/resources/Intermediate%20version%20control%20with%20Git.pptx?d=w33d15b9f24e94794aaa7624d5b908dd3&csf=1&web=1&e=rgIzM0)
@@ -670,15 +675,10 @@ Some people prefer to use a GUI to work with Git. Let's explore that using VSCod
   - Show the out of "Accept combination"
   - Show it can also be edited manually
 
-## 15:05 - Summarize key points - 5' - CATA
+## 15:05 - - 💪 Final Vevox - 10' - CATA
 
-Using VS code
+Branching and merging with Git
 
-- **Branches**: create isolated lines of development with `git branch` and `git switch`.
-- **Merging**: bring changes together with `git merge`. Git creates a merge commit
-- **Conflicts**: happen when the same lines were changed in both branches. Always: edit -> remove markers -> `git add` -> `git commit`
-- **Remote workflows**: `clone`, `push`, `pull`. Pull before you push. Conflicts can happen on remotes too, and are resolved the same way
-- **Escape hatches**: if a conflict surprises you and you need time to think `git merge --abort` is a safe exit
 
 ## 15:10 - Give feedback about the course - 5' - CATA
 
