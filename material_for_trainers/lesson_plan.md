@@ -680,6 +680,6 @@ Some people prefer to use a GUI to work with Git. Let's explore that using VSCod
 Branching and merging with Git
 
 
-## 15:10 - Give feedback about the course - 5' - CATA
+## 15:15 - Give feedback about the course - 5' - CATA
 
 Go to the link in `links.md`
