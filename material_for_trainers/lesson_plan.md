@@ -619,16 +619,15 @@ under Moon gravity of 1.62 m/s2
 
 > ⚠️ Rebase rewrites commit history. It is safe on a local branch that you have not shared with anyone. Avoid rebasing branches that have already been pushed.
 
-## 14:15 - Break - 15'
 
-## 14:30 - 💻 PRACTICAL - Conflicts with Remote Repositories - 40' - CATA
+## 14:15 - 💻 PRACTICAL - Conflicts with Remote Repositories - 40' - CATA
 
 
 see `PRACTICAL_remote_conflicts.md`
 
 Share experiences or highlight concepts that you noticed were still a bit confusing.
 
-## 15:10 - VS Code demo - 10' - CATA
+## 14:55 - VS Code demo - 10' - CATA
 
 Some people prefer to use a GUI to work with Git. Let's explore that using VSCode. I will do a short demo.
 
@@ -675,7 +674,7 @@ Some people prefer to use a GUI to work with Git. Let's explore that using VSCod
   - Show the out of "Accept combination"
   - Show it can also be edited manually
 
-## 15:20 - Summarize key points - 5' - CATA
+## 15:05 - Summarize key points - 5' - CATA
 
 Using VS code
 
@@ -685,6 +684,6 @@ Using VS code
 - **Remote workflows**: `clone`, `push`, `pull`. Pull before you push. Conflicts can happen on remotes too, and are resolved the same way
 - **Escape hatches**: if a conflict surprises you and you need time to think `git merge --abort` is a safe exit
 
-## 15:25 - Give feedback about the course - 5' - CATA
+## 15:10 - Give feedback about the course - 5' - CATA
 
 Go to the link in `links.md`
