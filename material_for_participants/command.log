@@ -37,3 +37,4 @@ git branch pa
 git branch pe
 git switch -c pi
 git log --oneline
+git branch -m pa po
