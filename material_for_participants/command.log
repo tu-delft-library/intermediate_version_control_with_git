@@ -94,3 +94,5 @@ git commit -m "Print velocity in b1"
 git lg
 clear
 git switch main
+git status
+git diff
