@@ -133,3 +133,5 @@ git diff main b2
 git branch
 git diff b2 main
 git diff main b2
+git branch
+git merge b2
