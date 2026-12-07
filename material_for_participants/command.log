@@ -55,3 +55,4 @@ git diff
 git add velocity.py 
 git commit -m "Convert velocity to km/h on b1"
 git status
+cat velocity.py 
