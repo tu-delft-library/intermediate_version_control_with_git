@@ -88,3 +88,4 @@ git commit -m "Print velocity on  main (wrong unit)"
 git switch b1
 nano velocity.py 
 git diff
+clear
