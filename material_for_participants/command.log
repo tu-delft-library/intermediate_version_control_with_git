@@ -41,3 +41,4 @@ git branch -m pa po
 git switch po
 git switch main
 git branch -d pe pi po
+git log --oneline
