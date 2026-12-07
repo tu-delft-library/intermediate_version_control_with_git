@@ -155,3 +155,4 @@ git branch
 git merge bad-merge
 cat velocity.py 
 git status
+git merge --abort
