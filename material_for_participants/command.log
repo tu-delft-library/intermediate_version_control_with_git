@@ -113,3 +113,4 @@ git diff HEAD~50
 git rev-list --count HEAD
 git branch
 git diff b2 b1 
+clear
