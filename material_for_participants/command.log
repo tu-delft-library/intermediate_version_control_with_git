@@ -198,3 +198,4 @@ git pull
 git branch
 git switch -c round
 nano velocity.py 
+python velocity.py 
