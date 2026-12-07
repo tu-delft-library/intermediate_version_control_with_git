@@ -7,3 +7,4 @@ ls
 cat velocity.py 
 git log --oneline
 ls
+clear
