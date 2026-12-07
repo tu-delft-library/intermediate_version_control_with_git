@@ -18,3 +18,4 @@ git branch
 git status
 git log --oneline
 python velocity.py 
+git branch -m b1 b2
