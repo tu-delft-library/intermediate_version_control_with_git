@@ -208,3 +208,4 @@ git commit -m "Round velocity to have 2 decimals"
 git lg
 git switch round 
 git rebase main
+git lg
