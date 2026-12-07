@@ -5,3 +5,4 @@ git status
 git remote -v
 ls
 cat velocity.py 
+git log --oneline
