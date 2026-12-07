@@ -97,3 +97,4 @@ git switch main
 git status
 git diff
 git diff HEAD~1 HEAD
+clear
