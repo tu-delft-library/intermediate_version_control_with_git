@@ -65,3 +65,4 @@ git lg
 clear
 git switch b2
 nano velocity.py 
+git add velocity.py 
