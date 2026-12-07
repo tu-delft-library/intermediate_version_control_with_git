@@ -13,3 +13,4 @@ git config --global log.excludeDecoration 'refs/remotes/origin/HEAD'
 git log --oneline
 git branch
 git branch b1
+git banch
