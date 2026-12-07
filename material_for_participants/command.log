@@ -200,3 +200,4 @@ git switch -c round
 nano velocity.py 
 python velocity.py 
 git add velocity.py 
+git commit -m "Round velocity_kmh to have 2 decimals"
