@@ -137,3 +137,4 @@ git branch
 git merge b2
 clear
 git switch main
+git switch bad-merge
