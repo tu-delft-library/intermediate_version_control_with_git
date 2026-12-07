@@ -30,3 +30,4 @@ git log --oneline
 git branch b1
 git switch -c b2
 git lob --oneline
+git log --oneline
