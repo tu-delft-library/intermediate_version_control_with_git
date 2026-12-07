@@ -45,3 +45,4 @@ git log --oneline
 git status
 nano velocity.py 
 git diff
+git add velocity.py 
