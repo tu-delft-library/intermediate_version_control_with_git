@@ -560,8 +560,8 @@ git push origin main
 We confirm in GitHub that we see the changes. Notice that only the `main` branch was pushed. You can push other branches by specifying the branch name or by using the flag `--all`
 
 ```console
-git push origin b1
-git push origin --all
+git push -u origin b1 # move to that branch b1 and push also 
+git push origin --all # it will push all commits from different branches to ther upstream remote
 ```
 
 Check in GitHub that you can see the branches.
