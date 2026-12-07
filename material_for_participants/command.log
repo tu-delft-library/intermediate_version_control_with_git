@@ -99,3 +99,4 @@ git diff
 git diff HEAD~1 HEAD
 clear
 git diff main b1
+git diff main b1~1
