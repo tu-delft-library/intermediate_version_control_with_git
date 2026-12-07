@@ -78,3 +78,4 @@ git switch b2
 git log --oneline
 git lg
 clear
+git switch main
