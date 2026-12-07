@@ -3,3 +3,4 @@ clear
 cd ~/Desktop/free_fall
 git status
 git remote -v
+ls
