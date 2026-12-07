@@ -143,3 +143,5 @@ git switch -c bad-merge
 nano velocity.py 
 python velocity.py 
 git status
+git add velocity.py 
+clear
