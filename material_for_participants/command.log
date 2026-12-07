@@ -1,1 +1,3 @@
 
+exportPS1="$ "
+export PS1="$ "
