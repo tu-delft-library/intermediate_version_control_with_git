@@ -123,3 +123,4 @@ nano velocity.py
 git status
 git add velocity.py 
 clear
+git status
