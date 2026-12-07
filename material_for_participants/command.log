@@ -107,3 +107,4 @@ git diff HEAD
 git diff HEAD~1
 git log --oneline
 clear
+git diff HEAD~2
