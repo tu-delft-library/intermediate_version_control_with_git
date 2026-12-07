@@ -72,3 +72,4 @@ clear
 gitautopush .
 git branch 
 git push -u origin 2026-12-07 
+ls
