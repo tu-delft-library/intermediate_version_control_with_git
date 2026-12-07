@@ -189,3 +189,4 @@ git switch main
 git pull
 nano velocity.py 
 git status
+git add velocity.py 
