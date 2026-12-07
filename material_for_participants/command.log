@@ -8,3 +8,4 @@ cat velocity.py
 git log --oneline
 ls
 clear
+git log --oneline
