@@ -271,6 +271,19 @@ git diff main~1 b1~1    # changes between parent of latest commit on main and pa
 
 See `exercises.md`. There is an optional challenge.
 
+Exercise:
+Follow the steps listed below:
+
+- Move to branch `b2`
+- Inspect several previous versions in the history of `b2` using `git diff` with appropriate arguments
+- How far back in the history of branch `b2` can you go?
+`git rev-list --count HEAD` # will give the max number of commits in that branch that are reachable from the HEAD
+    - If you see `:` it means there is more content waiting to be shown. 
+    - Click `Enter` to continue scrolling. 
+    - When you reach the end, press `q` to exit
+- Inspect the differences between the latest commit of branch `b2` and branch `b1`
+- Inspect the differences between the `main` branch and the parent of the latest commit on branch `b2`
+
 Solution:
 
 ```console
@@ -349,6 +362,18 @@ git lg                                                   # see merge visually
 
 See `exercises.md`. There is an optional challenge under exercise 4.
 
+Exercise 4:
+
+Follow the steps listed below:
+
+- Inspect the differences of `velocity.py` between branches. What lines are there in `velocity.py` in `main` but not in `b2`? 
+- Merge `b2` into `main`
+- Solve any conflicts. The equation is equivalent, but it's easier to keep the whole change from `main`
+- Commit the merge
+- Verify the outcome with a graphed `git log`
+- Run the script. You should see the text `After 2.0 s ... 19.62 m/s or 70.632 km/h`
+- With the merge complete and the script running, you can delete the branch `b2`
+
 Solution 4:
 
 ```console
@@ -384,7 +409,45 @@ git lg                          # verify
 python velocity                 # it still runs!
 git branch -d b2                # the history stays but 'tags' of the branch is deleted
 ```
+Exercise 5:
 
+Merges don't always go as planned. In this exercise you will practice how to cancel a merge while it is in progress.
+
+- Make sure you are on the `main` branch
+- Create a new branch called `bad-merge` and step into it
+- Open `velocity.py` with nano
+- Add the line
+```python
+print("under a gravity of", gravity, "km/s2")
+```
+- Run the script. You should see the new line `under a gravity of 9.81 km/s2`
+- Commit your changes with the message `Print gravity - wrong units`
+- Switch back to `main`
+- Open `velocity.py` with nano
+- Add the line
+```python
+print("under a gravity of", gravity, "m/s2")
+```
+- Run the script. You should see the new line `under a gravity of 9.81 m/s2`
+- Commit your changes with the message `Print gravity - correct units`
+- Merge `bad-merge` branch into `main`
+- Use `cat` to see the content of `velocity.py`
+- Check the status of git. You should see something like:
+```
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   velocity.py
+```
+- You notice the changes from `bad-merge` do not make sense. So you decide to take a step back.
+- Use the command `git merge --abort` to cancel the merge process
+- Check the status of git
+- Use `cat` to see the content of `velocity.py`
+- Check the history of git and confirm there was no merge commit created
+- Force delete the `bad-merge` branch using `git branch -D bad-merge`
 
 Solution 5:
 
@@ -561,6 +624,47 @@ Visit GitHub and confirm the resolved file is there.
 > **Key message:** the conflict resolution steps are identical whether the divergence comes from a colleague or from your own edit on GitHub. **Pull before you push.**
 
 ## 14:00 - 6 💪 Rebase instead of merge - 15' - TRAINER TWO
+
+Exercise:
+
+We can use rebase when the changes touch different files or clearly separate parts of a file. This way the rebase is a clean, non-conflicting replay of `history`.
+
+Let's make the output more readable. We will round the value stored in the variable `velocity_kmh` to have only 2 decimals. We used this operation in the `PRACTICAL_collaboration.md` in the last session.
+
+- Pull the latest `main` from remote
+- Create a new branch called `round` from `main` and switch to it
+- Open `velocity.py` and change `velocity_kmh = round(velocity * 3.6, 2)`
+- Run the script. You should see
+```
+After 2.0 s a free falling object reaches 3.24 m/s
+or 11.66 km/h
+under Moon gravity of 1.62 m/s2
+```
+- Stage and commit it with the message `Round velocity_kmh to have 2 decimals`
+- Switch back to `main`
+- You decide the ensure the variable `velocity` also has two decimals
+- Open `velocity.py` and change `velocity = round(gravity * time, 2)`
+- Run `velocity.py`. You should see
+```python
+After 2.0 s a free falling object reaches 3.24 m/s
+or 11.664000000000001 km/h
+under Moon gravity of 1.62 m/s2
+```
+- Stage and commit it with the message `Round velocity to have 2 decimals`
+- Inspect the result with `git lg` (or the longer version `git log --oneline --all --graph`).
+- Notice that the two branches (`main` and `round`) have now diverged
+- Switch back to `round` and run `git rebase main`. You should see:
+```
+Successfully rebased and updated refs/heads/round.
+```
+- Inspect the result with `git lg` (or the rebase version `git log --oneline --all --graph`)
+
+    Compare what you see with the graph from the previous merges:
+    - Where does `round` sit relative to `main`?
+    - What happened to the original commit on `round`?
+
+- Switch to `main` and merge `round` with `git merge round`
+- Check the graph again — notice that instead of a merge, Git just slides the `main` pointer up to match, like `fast-forwarding` a video to where you already know it ends.
 
 Solution:
 
