@@ -89,3 +89,4 @@ git switch b1
 nano velocity.py 
 git diff
 clear
+git add velocity.py 
