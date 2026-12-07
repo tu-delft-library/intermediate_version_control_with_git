@@ -79,3 +79,4 @@ git log --oneline
 git lg
 clear
 git switch main
+nano velocity.py 
