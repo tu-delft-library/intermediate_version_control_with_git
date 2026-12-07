@@ -20,3 +20,4 @@ git log --oneline
 python velocity.py 
 git branch -m b1 b2
 git branch
+git log --oneline
