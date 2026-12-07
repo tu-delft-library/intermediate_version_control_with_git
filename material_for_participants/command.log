@@ -61,3 +61,4 @@ cat velocity.py
 git log --oneline --all --graph
 git log --oneline --all --graph -n 10
 git config --global alias.lg "log --oneline --all --graph -n 10"
+git lg
