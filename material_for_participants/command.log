@@ -17,3 +17,4 @@ git banch
 git branch
 git status
 git log --oneline
+python velocity.py 
