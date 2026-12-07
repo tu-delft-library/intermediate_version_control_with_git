@@ -146,3 +146,4 @@ git status
 git add velocity.py 
 clear
 git commit -m "Print gravity - wrong units"
+git switch main
