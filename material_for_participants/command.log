@@ -153,3 +153,4 @@ git add velocity.py
 git commit -m "Print gravity - correct units"
 git branch
 git merge bad-merge
+cat velocity.py 
