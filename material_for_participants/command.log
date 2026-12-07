@@ -183,3 +183,4 @@ git commit -m "Use Moon gravity in velocity.py"
 git status
 git commit -m "Use Moon gravity"
 git push 
+git pull origin main
