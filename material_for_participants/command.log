@@ -42,3 +42,4 @@ git switch po
 git switch main
 git branch -d pe pi po
 git log --oneline
+git status
