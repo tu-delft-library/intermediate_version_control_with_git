@@ -59,3 +59,4 @@ cat velocity.py
 git switch main
 cat velocity.py 
 git log --oneline --all --graph
+git log --oneline --all --graph -n 10
