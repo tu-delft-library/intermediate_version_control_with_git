@@ -75,3 +75,5 @@ git push -u origin 2026-12-07
 ls
 git branch
 git switch b2
+git log --oneline
+git lg
