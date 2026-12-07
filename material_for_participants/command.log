@@ -194,3 +194,5 @@ git commit -m "Merge remote and local changes"
 git status
 git push 
 clear
+git pull
+git branch
