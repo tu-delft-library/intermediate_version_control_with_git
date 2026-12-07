@@ -43,3 +43,5 @@ git switch main
 git branch -d pe pi po
 git log --oneline
 git status
+nano velocity.py 
+git diff
