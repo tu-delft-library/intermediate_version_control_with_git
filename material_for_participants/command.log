@@ -166,3 +166,5 @@ git status
 git branch
 git push -u origin main 
 eval $(ssh-agent -s)
+ssh-add ~/.ssh/wsl
+clear
