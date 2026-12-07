@@ -90,3 +90,4 @@ nano velocity.py
 git diff
 clear
 git add velocity.py 
+git commit -m "Print velocity in b1"
