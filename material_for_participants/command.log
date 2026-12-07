@@ -106,3 +106,4 @@ git switch b2
 git diff HEAD 
 git diff HEAD~1
 git log --oneline
+clear
