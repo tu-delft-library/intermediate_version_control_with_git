@@ -85,3 +85,4 @@ python velocity.py
 clear
 git add velocity.py 
 git commit -m "Print velocity on  main (wrong unit)"
+git switch b1
