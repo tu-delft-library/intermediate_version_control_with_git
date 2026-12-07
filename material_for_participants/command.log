@@ -160,3 +160,4 @@ git status
 cat velocity.py 
 git branch -D bad-merge
 git lg
+gitautopush .
