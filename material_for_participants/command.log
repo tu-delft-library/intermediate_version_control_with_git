@@ -174,3 +174,4 @@ git branch
 git switch b1
 git status
 git push -u origin b1
+git pull origin b1
