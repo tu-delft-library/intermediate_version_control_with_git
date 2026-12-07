@@ -51,3 +51,4 @@ git status
 git switch b1
 git branch
 nano velocity.py 
+git diff
