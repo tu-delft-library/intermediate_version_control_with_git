@@ -119,3 +119,5 @@ clear
 git switch main
 git diff main b1
 git merge -m "Merge b1" b1 
+nano velocity.py 
+git status
