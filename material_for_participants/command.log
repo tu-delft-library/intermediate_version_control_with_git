@@ -46,3 +46,4 @@ git status
 nano velocity.py 
 git diff
 git add velocity.py 
+git commit -m "Convert velocity to km/h"
