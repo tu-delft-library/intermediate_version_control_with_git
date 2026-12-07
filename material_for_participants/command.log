@@ -209,3 +209,4 @@ git lg
 git switch round 
 git rebase main
 git lg
+git switch main
