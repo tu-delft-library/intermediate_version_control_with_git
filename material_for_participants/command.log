@@ -28,3 +28,4 @@ git branch b1
 git switch b1
 git log --oneline
 git branch b1
+git switch -c b2
