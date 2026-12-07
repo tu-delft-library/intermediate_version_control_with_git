@@ -1,2 +1,5 @@
 clear
 git autopush . 
+gitautopush . 
+eval $(ssh-agent -s)
+ssh-add ~/.ssh/wsl
