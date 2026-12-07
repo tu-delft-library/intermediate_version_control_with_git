@@ -31,28 +31,33 @@ Open another tab in the `hidden terminal`, `cd` to `<local-repo-directory>` and 
 gitautopush --sleep 10 .
 ```
 
+#### Open vevox
+- Open vevox in different browser tab [TuDelft Vevox](https://tudelft.vevox.com/#/meetings)
+- Open `Branching and merging with Git`
+- Present and keep it open for later
+
 #### Open slides
 
 Slides work better if you open them in your device: [slides](https://tud365.sharepoint.com/:p:/r/sites/ResearchDataServices/Gedeelde%20documenten/Training/Research_Software_Training/lesson_plans/resources/Intermediate%20version%20control%20with%20Git.pptx?d=w33d15b9f24e94794aaa7624d5b908dd3&csf=1&web=1&e=rgIzM0)
 
 ## 9:20 - Buffer - 10'
 
-## 9:30 - Participants land - 5' - TRAINER ONE
+## 9:30 - Participants land - 5' - CATA
 
 ☕ Remind them about coffee at the entrance of library
 
-## 9:35 - Housekeeping - 5' - TRAINER ONE
+## 9:35 - Housekeeping - 5' - CATA
 
 - ✅ Roll call + 🤝 Code of Conduct
 - 🙋 Getting help (🆘 red ✅ green stickers)
 
-## 9:40 - Icebreaker - 5' - TRAINER ONE
+## 9:40 - Icebreaker - 5' - CATA
 
 🎥 Icebreaker instructions on slides
 
 > *START AUTOPUSH*
 
-## 9:45 - Check your starting point - 10' - TRAINER ONE
+## 9:45 - Check your starting point - 10' - CATA
 
 > Because we are doing trainer split, both trainers work on the same remote repository. Before the workshop: 
 > - ensure your `free_fall` repository is at the same state after `Git fundamentals` day one` + home assignment. Check [the solution from the home assignment](https://github.com/tu-delft-library/introduction_to_version_control_with_git/blob/main/material_for_participants/PRACTICAL_putting_it_all_together.md#%EF%B8%8Fsolution-to-start-this-practical%EF%B8%8F)
@@ -64,19 +69,24 @@ Today we continue in the repository we started last time. Everyone moves into it
 cd ~/Desktop/free_fall
 git status                  # clean working tree
 git remote -v               # origin points to my own GitHub repository
-git log --oneline           
-ls                          # LICENSE	README.md	distance.py	time.py	velocity.py data debug.log
+          
+ls          # LICENSE	README.md	
+            # distance.py	time.py	velocity.py 
+            # if you didn't pull fresh - untracked files data debug.log
 cat velocity.py
 ```
 
 `velocity.py` should look like this:
 
 ```python
-# Final velocity of an object after free falling during a given time
+# Final velocity of a free falling object after given time
 gravity = 9.81
 time = 2.0
 velocity = gravity * time
 print("After", time, "s a free falling object reaches", velocity, "m/s")
+```
+```console
+git log --oneline 
 ```
 Ask if everyone has a similar history (the exact number of commits will differ):
 
@@ -90,11 +100,18 @@ Ask participants who did not finish the home assignment, or whose repo got messy
 
 > 🆘 red ✅ green stickers
 
-## 9:55 - Introduction to branches - 10' - TRAINER ONE
+
+## 9:55 - Introduction to branches - 10' - CATA
 
 🎥 Use [slides](https://tud365.sharepoint.com/:p:/r/sites/ResearchDataServices/Gedeelde%20documenten/Training/Research_Software_Training/lesson_plans/resources/Intermediate%20version%20control%20with%20Git.pptx?d=w33d15b9f24e94794aaa7624d5b908dd3&csf=1&web=1&e=rgIzM0)
 
-## 10:05 - New commands for branching - 10' - TRAINER ONE
+## 10:05 - New commands for branching - 10' - CATA
+As we add branches the output of `git log` becomes more crowded. So let's change one thing in settings to make it easier to read
+
+```
+git config --global log.excludeDecoration 'refs/remotes/origin/HEAD'
+```
+This hides the position of the `head` in the remote. This is rarely useful so there is no harm in hiding it. We still keep the `origin/main` tag which tells us where in the history there remote is.
 
 ```console
 git branch              # check branches (explain the * pointing to main)
@@ -131,7 +148,7 @@ Output should look similar to (`origin/main` decoration may appear in a differen
 hash (HEAD -> main, origin/main, b2, b1) Ignore log and data files
 ```
 
-## 10:15 - 1 💪 Get familiar with branches - 10' - TRAINER ONE
+## 10:15 - 1 💪 Get familiar with branches - 10' - CATA
 
 See `exercises.md`. There is an optional challenge.
 
@@ -151,7 +168,7 @@ git branch -d pe pi po
 git log --oneline
 ```
 
-## 10:25 - Develop on different branches - 10' - TRAINER ONE
+## 10:25 - Develop on different branches - 10' - CATA
 
 ```console
 git status                  # confirm branch b1
@@ -167,7 +184,9 @@ git diff
 git add velocity.py
 git commit -m "Convert velocity to km/h"    # commit changes on main
 git status
-git switch b1
+git switch b1            # IMPORTANT: note if git confirms the switch
+                         # Switched to branch 'b1'
+git branch               # if in doubt, check in which branch you are                        
 git log --oneline
 nano velocity.py          # same change on b1
 ```
@@ -185,7 +204,7 @@ cat velocity.py                             # see same contents of file in main 
 git log --oneline --all --graph             # NEW COMMAND: see all branches + graph
 ```
 
-Notice the HEAD pointing to the main branch. The **commits are different** even if the changes are similar. The commits have the metadata about branch.
+Notice the HEAD pointing to the main branch. The **commits are different** even if the changes are similar. The commits have the metadata about branch + hash.
 
 This command is long and we will type it many times. Let's make a shortcut (an *alias*). `-n 10` shows only that last 10 commits.
 
@@ -197,7 +216,7 @@ git lg                      # same output, much shorter to type
 
 From now on we use `git lg`
 
-## 10:35 - 2 💪 Commit in a secondary branch - 5' - TRAINER ONE
+## 10:35 - 2 💪 Commit in a secondary branch - 5' - CATA
 
 See `exercises.md`.
 
@@ -223,13 +242,15 @@ git lg
 
 > **Trainer change** push and pull git@github.com:catactg/free\_fall.git
 
-## 10:55 - Explore differences across branches - 10' - TRAINER TWO
+## 10:55 - Explore differences across branches - 10' - LEILA
 
 > *START AUTOPUSH*
 
 Let's keep adding to our history:
 
 ```console
+git status              # confirm no local changes
+git lg                  # see three last commits on 3 branches          
 git switch main
 nano velocity.py         # on main: add a print line (with mistake - wrong unit)
 ```
@@ -259,7 +280,7 @@ Maybe we are confused about what was done on which branch. Let's see how to inve
 
 ```console
 git switch main
-git diff                # changes from working dir to latest commit
+git diff                # changes from working tree to latest commit
 git diff HEAD~1 HEAD    # REMEMBER: changes between latest and one before latest commit
 git diff main b1        # changes between main and b1, in the last commit , on files
 git diff main b1~1      # changes between main and parent of the latest commit on branch b1
@@ -267,7 +288,7 @@ git diff main~1 b1~1    # changes between parent of latest commit on main and pa
                         # No difference on this one. Both files have the same content
 ```
 
-## 11:05 - 3 💪 Explore differences across branches - 10' - TRAINER TWO
+## 11:05 - 3 💪 Explore differences across branches - 10' - LEILA
 
 See `exercises.md`. There is an optional challenge.
 
@@ -297,7 +318,7 @@ git diff b2 b1
 git diff main b2~1
 ```
 
-## 11:15 - Merging branches and conflict resolution - 15' - TRAINER TWO
+## 11:15 - Merging branches and conflict resolution - 15' - LEILA
 
 We are done with developing on `b1` and want to merge to `main`. For this we first *stand* on main branch (with `switch`) and then apply the merge.
 
@@ -330,7 +351,7 @@ nano velocity.py         # edit the file within the conflict markers
 `velocity.py` should look like this:
 
 ```python
-# Final velocity of an object after free falling during a given time
+# Final velocity of a free falling object after given time
 gravity = 9.81
 time = 2.0
 velocity = gravity * time
@@ -348,17 +369,17 @@ git diff             # diff shows nothing! merge state - similar to staging
 During a merge, conflicting files go to a different state while the conflict is resolved and a commit is done. The easiest way to see the state of the file is to show the content using `cat`.
 
 ```console
-python velocity.py                                       # now it runs
-git add velocity.py                                      # mark resolution
-git status                                               # verify
-git commit -m "Merge changes from b1 into main"          # conclude merge 
-git status                                               # verify
-git lg                                                   # see merge visually
+python velocity.py          # now it runs
+git add velocity.py         # mark resolution
+git status                  # verify
+git commit -m "Merge changes from b1 into main" # conclude merge 
+git status                  # verify
+git lg                      # see merge visually
 ```
 
 > **ADVANCED** If you really want to see the differences during a merge use: `git diff :1:velocity.py :2:velocity.py`
 
-## 11:30 - 4 💪 A first type for merge and 5 💪 Undo a Bad Merge - 15' - TRAINER TWO
+## 11:30 - 4 💪 A first type for merge and 5 💪 Undo a Bad Merge - 15' - LEILA
 
 See `exercises.md`. There is an optional challenge under exercise 4.
 
@@ -456,13 +477,13 @@ git switch main
 git branch bad-merge
 git switch bad-merge
 ```
-in `velocity.py` add
+in `velocity.py` add (yes - wrong units)
 ```python
 print("under a gravity of", gravity, "km/s2")
 ```
 ```console
 git add velocity.py
-git commit -m "Print gravity on bad-merge"
+git commit -m "Print gravity - wrong units"
 git switch main
 ```
 in `velocity.py` add
@@ -471,7 +492,7 @@ print("under a gravity of", gravity, "m/s2")
 ```
 ```console
 git add velocity.py
-git commit -m "Print gravity on main"
+git commit -m "Print gravity - correct units"
 git merge bad-merge          # conflict!
 cat velocity.py             # conflict markers are visible
 git status                  # velocity.py listed as "both modified"
@@ -500,13 +521,13 @@ The top of the history should look like this (hashes will differ, and remote dec
 * | 1d1f992 Print velocity on main (wrong unit)
 * | 8dd6d57 Convert velocity to km/h
 |/  
-* 9c793c1 (origin/main, origin/HEAD) Ignore log and data files
+* 9c793c1 (origin/main) Ignore log and data files
 * 9bfc0aa Show result in human readable format
 ```
 
 ## 11:45 - Break - 15'
 
-## 12:00 - 💻 PRACTICAL - Understanding merge conflicts - 30' - TRAINER ONE
+## 12:00 - 💻 PRACTICAL - Understanding merge conflicts - 30' - CATA
 
 see `PRACTICAL_merge_conflicts.md`
 
@@ -514,7 +535,7 @@ Do not solve the PRACTICAL live. Just ask questions, share experiences or highli
 
 ## 12:30 - Lunch - 60'
 
-## 13:30 - Remote operations revisited - 10' - TRAINER TWO
+## 13:30 - Remote operations revisited - 10' - LEILA
 
 🎥 Use [slides](https://tud365.sharepoint.com/:p:/r/sites/ResearchDataServices/Gedeelde%20documenten/Training/Research_Software_Training/lesson_plans/resources/Intermediate%20version%20control%20with%20Git.pptx?d=w33d15b9f24e94794aaa7624d5b908dd3&csf=1&web=1&e=rgIzM0)
 
@@ -528,7 +549,7 @@ Explain **divergent branches**: both the local and remote `main` have moved forw
 
 Explain the two most common options: `merge` and `rebase`.
 
-## 13:40 - Remote operations live coding - 10' - TRAINER TWO
+## 13:40 - Remote operations live coding - 10' - LEILA
 
 We made some local changes before lunch that are not pushed yet. So let's do that to ensure our remote repo is up to date
 
@@ -557,7 +578,7 @@ If you want to sync all the branches from the remote to your local repo, you nee
 git fetch --all
 ```
 
-## 13:50 - Solve a conflict when pushing - 10' - TRAINER TWO
+## 13:50 - Solve a conflict when pushing - 10' - LEILA
 
 
 Make a small edit directly on GitHub (via the web editor):
@@ -623,7 +644,7 @@ Visit GitHub and confirm the resolved file is there.
 
 > **Key message:** the conflict resolution steps are identical whether the divergence comes from a colleague or from your own edit on GitHub. **Pull before you push.**
 
-## 14:00 - 6 💪 Rebase instead of merge - 15' - TRAINER TWO
+## 14:00 - 6 💪 Rebase instead of merge - 15' - LEILA
 
 Exercise:
 
@@ -703,16 +724,15 @@ under Moon gravity of 1.62 m/s2
 
 > ⚠️ Rebase rewrites commit history. It is safe on a local branch that you have not shared with anyone. Avoid rebasing branches that have already been pushed.
 
-## 14:15 - Break - 15'
 
-## 14:30 - 💻 PRACTICAL - Conflicts with Remote Repositories - 40' - TRAINER ONE
+## 14:15 - 💻 PRACTICAL - Conflicts with Remote Repositories - 40' - CATA
 
 
 see `PRACTICAL_remote_conflicts.md`
 
 Share experiences or highlight concepts that you noticed were still a bit confusing.
 
-## 15:10 - VS Code demo - 10' - TRAINER ONE
+## 14:55 - VS Code demo - 10' - CATA
 
 Some people prefer to use a GUI to work with Git. Let's explore that using VSCode. I will do a short demo.
 
@@ -759,16 +779,11 @@ Some people prefer to use a GUI to work with Git. Let's explore that using VSCod
   - Show the out of "Accept combination"
   - Show it can also be edited manually
 
-## 15:20 - Summarize key points - 5' - TRAINER ONE
+## 15:05 - - 💪 Final Vevox - 10' - CATA
 
-Using VS code
+Branching and merging with Git
 
-- **Branches**: create isolated lines of development with `git branch` and `git switch`.
-- **Merging**: bring changes together with `git merge`. Git creates a merge commit
-- **Conflicts**: happen when the same lines were changed in both branches. Always: edit -> remove markers -> `git add` -> `git commit`
-- **Remote workflows**: `clone`, `push`, `pull`. Pull before you push. Conflicts can happen on remotes too, and are resolved the same way
-- **Escape hatches**: if a conflict surprises you and you need time to think `git merge --abort` is a safe exit
 
-## 15:25 - Give feedback about the course - 5' - TRAINER ONE
+## 15:15 - Give feedback about the course - 5' - CATA
 
 Go to the link in `links.md`

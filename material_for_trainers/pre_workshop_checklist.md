@@ -6,11 +6,16 @@
 - Clear the `material_for_participants/command.log` file
 - Make an [edu.nl](https://edu.nl/) link to point to `material_for_participants` folder of the new branch
 
+## Prepare de vevox
+- Ask @catactg for a duplicate of the vevox material and share it with you
+- You will display the vevox meeting id during the workshop so that participants can join
 
 ## `Links` document
 - Update the `links.md` file with any links participants will need.
 - Currently we are using good-old pen and paper for roll call. So the current file does not need updating per workshop run.
 - [OPTIONAL] If you have a feedback survey for this workshop, paste the link in `links.md`
+
+
 
 ## Slides
 - Update the [slides](https://tud365.sharepoint.com/:p:/r/sites/ResearchDataServices/Gedeelde%20documenten/Training/Research_Software_Training/lesson_plans/resources/branching%20and%20merging%20with%20git.pptx?d=w33d15b9f24e94794aaa7624d5b908dd3&csf=1&web=1&e=rmUzca)
@@ -38,8 +43,9 @@
 - Original instructions on setting up autopush can be found[here](https://github.com/4TUResearchData-Carpentries/workshop_notes)
 
 ## Clean up your system
-- Delete the `weather-notes` repo from your github
-- Delete `weather-notes` from your `Desktop`
+- Ensure your `free_fall` repository is at the same state after `Git fundamentals` day one` + home assignment. Check [the solution from the home assignment](https://github.com/tu-delft-library/introduction_to_version_control_with_git/blob/main/material_for_participants/PRACTICAL_putting_it_all_together.md#%EF%B8%8Fsolution-to-start-this-practical%EF%B8%8F)
+
+
 - If you are using a mac, make the terminal not transparent: 
     - Open the terminal
     - Open settings
