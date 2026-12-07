@@ -148,3 +148,5 @@ clear
 git commit -m "Print gravity - wrong units"
 git switch main
 nano velocity.py 
+python velocity.py 
+git add velocity.py 
