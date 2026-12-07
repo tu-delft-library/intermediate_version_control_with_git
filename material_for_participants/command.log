@@ -117,3 +117,4 @@ clear
 git diff main b2~1
 clear
 git switch main
+git diff main b1
