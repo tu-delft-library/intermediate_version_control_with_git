@@ -32,3 +32,4 @@ git switch -c b2
 git lob --oneline
 git log --oneline
 git switch main
+git log --oneline
