@@ -184,3 +184,5 @@ git status
 git commit -m "Use Moon gravity"
 git push 
 git pull origin main
+git config pull.rebase false
+git switch main
