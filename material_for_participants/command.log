@@ -170,3 +170,4 @@ ssh-add ~/.ssh/wsl
 clear
 git push -u origin main 
 git remote -v
+git branch
