@@ -26,3 +26,4 @@ git log --oneline
 git branch -d main
 git branch b1
 git switch b1
+git log --oneline
