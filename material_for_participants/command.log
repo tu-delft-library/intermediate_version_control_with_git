@@ -168,3 +168,5 @@ git push -u origin main
 eval $(ssh-agent -s)
 ssh-add ~/.ssh/wsl
 clear
+git push -u origin main 
+git remote -v
