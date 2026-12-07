@@ -193,3 +193,4 @@ git add velocity.py
 git commit -m "Merge remote and local changes"
 git status
 git push 
+clear
