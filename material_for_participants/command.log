@@ -83,3 +83,4 @@ nano velocity.py
 git diff
 python velocity.py 
 clear
+git add velocity.py 
