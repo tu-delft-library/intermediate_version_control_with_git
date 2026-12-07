@@ -162,3 +162,4 @@ git branch -D bad-merge
 git lg
 gitautopush .
 clear
+git status
