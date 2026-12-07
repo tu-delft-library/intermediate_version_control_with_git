@@ -129,3 +129,4 @@ git status
 clear
 git lg
 clear
+git diff main b2
