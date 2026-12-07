@@ -49,3 +49,4 @@ git add velocity.py
 git commit -m "Convert velocity to km/h"
 git status
 git switch b1
+git branch
