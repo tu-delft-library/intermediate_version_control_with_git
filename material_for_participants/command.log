@@ -136,3 +136,4 @@ git diff main b2
 git branch
 git merge b2
 clear
+git switch main
