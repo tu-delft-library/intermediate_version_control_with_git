@@ -130,3 +130,4 @@ clear
 git lg
 clear
 git diff main b2
+git branch
