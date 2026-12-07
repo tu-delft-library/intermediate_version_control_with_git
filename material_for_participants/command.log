@@ -141,3 +141,4 @@ git switch bad-merge
 git branch
 git switch -c bad-merge
 nano velocity.py 
+python velocity.py 
