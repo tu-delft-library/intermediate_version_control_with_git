@@ -190,3 +190,4 @@ git pull
 nano velocity.py 
 git status
 git add velocity.py 
+git commit -m "Merge remote and local changes"
