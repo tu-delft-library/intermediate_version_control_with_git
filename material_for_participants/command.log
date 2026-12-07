@@ -211,3 +211,4 @@ git rebase main
 git lg
 git switch main
 git merge round 
+git lg
