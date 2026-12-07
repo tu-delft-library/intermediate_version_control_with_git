@@ -199,3 +199,4 @@ git branch
 git switch -c round
 nano velocity.py 
 python velocity.py 
+git add velocity.py 
