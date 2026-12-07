@@ -128,3 +128,4 @@ git commit -m "Merge changes from b1 into main"
 git status
 clear
 git lg
+clear
