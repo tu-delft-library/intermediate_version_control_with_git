@@ -261,7 +261,7 @@ Maybe we are confused about what was done on which branch. Let's see how to inve
 git switch main
 git diff                # changes from working dir to latest commit
 git diff HEAD~1 HEAD    # REMEMBER: changes between latest and one before latest commit
-git diff main b1        # changes between main and b1
+git diff main b1        # changes between main and b1, in the last commit , on files
 git diff main b1~1      # changes between main and parent of the latest commit on branch b1
 git diff main~1 b1~1    # changes between parent of latest commit on main and parent of latest commit on b1
                         # No difference on this one. Both files have the same content
