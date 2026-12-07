@@ -118,3 +118,4 @@ git diff main b2~1
 clear
 git switch main
 git diff main b1
+git merge -m "Merge b1" b1 
