@@ -187,3 +187,4 @@ git pull origin main
 git config pull.rebase false
 git switch main
 git pull
+nano velocity.py 
