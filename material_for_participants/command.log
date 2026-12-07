@@ -177,3 +177,5 @@ git push -u origin b1
 git pull origin b1
 git switch main
 clear
+nano velocity.py 
+git add velocity.py 
