@@ -11,3 +11,4 @@ clear
 git log --oneline
 git config --global log.excludeDecoration 'refs/remotes/origin/HEAD'
 git log --oneline
+git branch
