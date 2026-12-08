@@ -1,5 +1,1 @@
 
-cd Desktop/
-cd free_fall/
-ls
-git log --oneline
