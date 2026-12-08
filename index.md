@@ -1,24 +1,25 @@
----
-layout: default
-title: Branching and merging with Git
+--- 
+layout: default 
+title: Readiness Quiz - Intermediate Version Control with Git 
+--- 
+ 
+# Readiness Quiz - Intermediate Version Control with Git
 
----
+- This is a self assessment quiz
 
-# Participant materials
+- It is **not graded**
 
-The [live command log]({{ '/material_for_participants/command.log' | relative_url }}) updates as commands are run during the workshop.
-
-{% assign participant_pages = site.pages | where_exp: "page", "page.path contains 'material_for_participants/'" | sort: "path" %}
-{% for page in participant_pages %}
-## {{ page.path | split: "/" | last | remove: ".md" | replace: "_", " " | escape }}
-
-<div class="participant-content">
-  {{ page.content | markdownify }}
+- If the test felt too hard, we recommend taking the [Version Control with Git](https://www.tudelft.nl/library/data-management/trainingen/trainingen-voor-onderzoekers-en/version-control-with-git) at TU Delft
+ 
+--- 
+ 
+<div class="iframe-wrapper">
+  <iframe
+    src="https://tudelft.h5p.com/content/1292811479795180797/embed"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
 </div>
-{% endfor %}
 
-<script>
-  document.querySelectorAll(".participant-content input[type='checkbox']").forEach((checkbox) => {
-    checkbox.disabled = false;
-  });
-</script>
+ 
+--- 
