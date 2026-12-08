@@ -11,6 +11,7 @@ Follow the steps listed below:
 4. Check the status message and the history in each branch you are in
 
 When you are finished:
+
 5. If you have a branch `master`, rename it to `main`
 6. Return to the branch `main`
 7. Delete all the branches you created in this exercise (**keep `b1` and `b2`**, we need them later)
@@ -183,7 +184,7 @@ git diff main b2~1
 #### 🚀 Optional challenge — detect a specific change
 
 1. Use `git log --oneline --all` or the shortcut `git lg` to list the commits across all branches
-2. Use `git diff <hash1> <hash2>` with pairs of commit hashes to narrow down which commit first introduced `print("or", velocity_kmh, "km/h")`
+2. Use `git diff <hash1> <hash2>` with pairs of commit hashes to narrow down which commit first introduced `print("or", velocity_kmh, "m/s")`
 3. Confirm your answer with `git show <hash>` — this shows the full content of a single commit
 
 <details>
