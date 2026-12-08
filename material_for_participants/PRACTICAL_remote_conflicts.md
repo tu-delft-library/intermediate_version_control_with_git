@@ -21,10 +21,10 @@ Git will never silently overwrite work. A rejected push or a pull conflict is Gi
 
 **Partner A:**
 
-- Navigate to your `free_fall` local repository
-- Check the status of git. You should be on `main` with no local changes
-- Check that `origin` points to **your own** GitHub repository
-- If `main` has commits that are not on GitHub yet, push them so that GitHub is up to date
+1. Navigate to your `free_fall` local repository
+2. Check the status of git. You should be on `main` with no local changes
+3. Check that `origin` points to **your own** GitHub repository
+4. If `main` has commits that are not on GitHub yet, push them so that GitHub is up to date
 
 <details>
 <summary>🔍 Click here for hints! </summary>
@@ -38,15 +38,15 @@ Git will never silently overwrite work. A rejected push or a pull conflict is Gi
 
 **Partner A:**
 
-- On GitHub, open your `free_fall` repository and go to **Settings → Collaborators**
-- Click **Add people**
-- Enter Partner One's GitHub username or the email tied to their GitHub account
-- Send the invite
+5. On GitHub, open your `free_fall` repository and go to **Settings → Collaborators**
+6. Click **Add people**
+7. Enter Partner One's GitHub username or the email tied to their GitHub account
+8. Send the invite
 
 **Partner One:**
 
-- Check your email or your GitHub notifications for the invite
-- Accept it
+9. Check your email or your GitHub notifications for the invite
+10. Accept it
 
 🔔 **Partner One confirms to Partner A** that the invite has been accepted
 
@@ -54,7 +54,7 @@ Git will never silently overwrite work. A rejected push or a pull conflict is Gi
 
 **Partner A**, in your `free_fall` folder:
 
-- Create `velocity_height.py` using nano and add the text below:
+11. Create `velocity_height.py` using nano and add the text below:
   ```python
   # Final velocity of an object dropped from a given height
   gravity = 9.81
@@ -63,9 +63,9 @@ Git will never silently overwrite work. A rejected push or a pull conflict is Gi
   velocity = math.sqrt(2 * gravity * height)
   print("An object dropped from", height, "m hits the ground at", velocity, "m/s")
   ```
-- Run `python velocity_height.py`. You should see `An object dropped from 20 m hits the ground at 19.809088823063014 m/s`
-- Stage `velocity_height.py` and commit with the message `Add velocity_height.py`
-- Push to the remote repository
+12. Run `python velocity_height.py`. You should see `An object dropped from 20 m hits the ground at 19.809088823063014 m/s`
+13. Stage `velocity_height.py` and commit with the message `Add velocity_height.py`
+14. Push to the remote repository
 
 
 <details>
@@ -86,10 +86,11 @@ Git will never silently overwrite work. A rejected push or a pull conflict is Gi
 You already have your own `free_fall` folder. To avoid mixing the two, you will clone Partner A's repository into a **different folder name**.
 
 **Partner One**, open your terminal and:
-- Move into your `Desktop` directory
-- Clone the repository at `git@github.com:PARTNER-A-USERNAME/free_fall.git` into a folder named `free_fall_partner`
-- Move into the new `free_fall_partner` folder
-- List the folder's contents. You should see `velocity_height.py` together with the other `.py` files
+
+15. Move into your `Desktop` directory
+16. Clone the repository at `git@github.com:PARTNER-A-USERNAME/free_fall.git` into a folder named `free_fall_partner`
+17. Move into the new `free_fall_partner` folder
+18. List the folder's contents. You should see `velocity_height.py` together with the other `.py` files
 
 <details>
 <summary>🔍 Click here for hints! </summary>
@@ -108,14 +109,14 @@ Partner One improves the comment at the top of `velocity_height.py`. Partner A a
 **Step 1 — Partner One pushes first**
 
 **Partner One**, in your `free_fall_partner` folder:
-- Open `velocity_height.py` for editing
-- Modify the first line (the comment) so that it shows the formula. The line should now read:
+1. Open `velocity_height.py` for editing
+2. Modify the first line (the comment) so that it shows the formula. The line should now read:
 ```python
 # Final velocity of an object dropped from a given height: v = sqrt(2 * g * h)
 ```
-- Check the differences in `velocity_height.py`
-- Stage `velocity_height.py` and commit with the message `One: add formula to comment`
-- Push changes to remote
+3. Check the differences in `velocity_height.py`
+4. Stage `velocity_height.py` and commit with the message `One: add formula to comment`
+5. Push changes to remote
 
 <details>
 <summary>🔍 Click here for hints! </summary>
@@ -131,15 +132,16 @@ Partner One improves the comment at the top of `velocity_height.py`. Partner A a
 **Step 2 — Partner A makes a different change and tries to push**
 
 **Partner A**, in your `free_fall` folder (do this only after Partner One tells you they've pushed):
-- Open `velocity_height.py` for editing
-- Add two new lines at the bottom and save:
+
+6. Open `velocity_height.py` for editing
+7. Add two new lines at the bottom and save:
 ```python
 velocity_kmh = velocity * 3.6
 print("or", velocity_kmh, "km/h")
 ```
-- Check the differences in `velocity_height.py`
-- Stage `velocity_height.py` and commit with the message `A: add velocity in km/h`
-- Push changes to remote
+8. Check the differences in `velocity_height.py`
+9. Stage `velocity_height.py` and commit with the message `A: add velocity in km/h`
+10. Push changes to remote
 
 You will see a rejection message like:
 
@@ -162,7 +164,8 @@ error: failed to push some refs to 'github.com:PARTNER-A-USERNAME/free_fall.git'
 **Step 3 — Partner A pulls, resolves, then pushes**
 
 **Partner A:**
-- Pull the latest changes from `origin/main`
+
+11. Pull the latest changes from `origin/main`
 
 Depending on Partner A's git settings, there might be a message like:
 ```
@@ -174,15 +177,17 @@ hint: You have divergent branches and need to specify how to reconcile them.
 ```
 
 Ask Git to reconcile the branches using `merge` by default:
-- Set your pull strategy to merge (`pull.rebase` set to `false`)
-- Try to pull again
+
+12. Set your pull strategy to merge (`pull.rebase` set to `false`)
+13. Try to pull again
 
 Since the changes are on **different lines**, Git will merge automatically and generate a new commit. You need to approve the commit message though! Save the changes and exit nano (`^o + ENTER + ^x`).
 
 Check that both changes are in `velocity_height.py` and push:
-- View the contents of `velocity_height.py`
-- Run `python velocity_height.py`. You should see two lines: `An object dropped from 20 m hits the ground at 19.809088823063014 m/s` and `or 71.31271976302685 km/h`
-- View the commit graph. It should look like this:
+
+14. View the contents of `velocity_height.py`
+15. Run `python velocity_height.py`. You should see two lines: `An object dropped from 20 m hits the ground at 19.809088823063014 m/s` and `or 71.31271976302685 km/h`
+16. View the commit graph. It should look like this:
 
 ```bash
 *   xxxxxxx (HEAD -> main) Merge branch 'main' of github.com:...
@@ -192,7 +197,7 @@ Check that both changes are in `velocity_height.py` and push:
 |/  
 * xxxxxxx Add velocity_height.py
 ```
-- Push changes to remote
+17. Push changes to remote
 
 <details>
 <summary>🔍 Click here for hints! </summary>
@@ -207,9 +212,10 @@ Check that both changes are in `velocity_height.py` and push:
 🔔 **Tell Partner One you've pushed the merge.**
 
 **Partner One**, sync up so you're both on the same page:
-- Pull the latest changes from `origin/main`
-- View the contents of `velocity_height.py`
-- View the commit graph
+
+18. Pull the latest changes from `origin/main`
+19. View the contents of `velocity_height.py`
+20. View the commit graph
 
 > **Success:** For both partners, `velocity_height.py` includes both changes (the new comment and the km/h lines) and the commit graph shows a merge commit.
 
@@ -222,34 +228,37 @@ Both partners improve the wording of the **same** `print` line in `velocity_heig
 **Step 1 — Partner A edits and pushes**
 
 **Partner A:**
-- Pull the latest changes from `origin/main`
-- Open `velocity_height.py` for editing
-- Modify the `print` line that starts with `print("An object dropped from"` so that `An object dropped from` becomes `A stone dropped from`. The line should now read:
+
+1. Pull the latest changes from `origin/main`
+2. Open `velocity_height.py` for editing
+3. Modify the `print` line that starts with `print("An object dropped from"` so that `An object dropped from` becomes `A stone dropped from`. The line should now read:
 ```python
 print("A stone dropped from", height, "m hits the ground at", velocity, "m/s")
 ```
-- Check the differences in `velocity_height.py`
-- Stage `velocity_height.py` and commit with the message `A: say stone instead of object`
-- Push changes to remote
+4. Check the differences in `velocity_height.py`
+5. Stage `velocity_height.py` and commit with the message `A: say stone instead of object`
+6. Push changes to remote
 
 🔔 **Partner One - DO NOT PULL YET** — we are simulating a case where Partner One edits the same line without "knowing" there are changes on the remote.
 
 **Step 2 — Partner One edits the same line without pulling first**
 
 **Partner One:**
-- Open `velocity_height.py` for editing
-- Modify the **same** `print` line so that `hits the ground at` becomes `hits the Earth's surface at`. The line should now read:
+
+7. Open `velocity_height.py` for editing
+8. Modify the **same** `print` line so that `hits the ground at` becomes `hits the Earth's surface at`. The line should now read:
 ```python
 print("An object dropped from", height, "m hits the Earth's surface at", velocity, "m/s")
 ```
-- Check the differences in `velocity_height.py`
-- Stage `velocity_height.py` and commit with the message `One: say Earth surface`
+9. Check the differences in `velocity_height.py`
+10. Stage `velocity_height.py` and commit with the message `One: say Earth surface`
 
 
 **Step 3 — Partner One pulls and sees the conflict**
 
 **Partner One:**
-- Pull the latest changes from `origin/main`
+
+11. Pull the latest changes from `origin/main`
 
 Depending on Partner One's git settings, there might be a message like:
 ```
@@ -260,8 +269,9 @@ hint: You have divergent branches and need to specify how to reconcile them.
 ...
 ```
 Ask Git to reconcile the branches using `merge` by default:
-- Set your pull strategy to merge (`pull.rebase` set to `false`)
-- Try to pull again
+
+12. Set your pull strategy to merge (`pull.rebase` set to `false`)
+13. Try to pull again
 
 Git stops as it finds a conflict. Since the changes are on **the same line**, Git asks you to manually solve the conflict. 
 ```
@@ -269,8 +279,8 @@ CONFLICT (content): Merge conflict in velocity_height.py
 ...
 ```
 
-- Check the status of git. `velocity_height.py` should be listed as `both modified`
-- Open `velocity_height.py` with `nano` — you'll see:
+14. Check the status of git. `velocity_height.py` should be listed as `both modified`
+15. Open `velocity_height.py` with `nano` — you'll see:
 
 ```
 <<<<<<< HEAD
@@ -294,11 +304,12 @@ print("A stone dropped from", height, "m hits the Earth's surface at", velocity,
 > **Nano tip:** Use `^K` to delete a whole line.
 
 **Partner One** deletes all three marker lines (and the versions of the `print` line you don't need), saves, then:
-- Use `cat` to confirm the contents of `velocity_height.py`
-- Run `python velocity_height.py`. You should see `A stone dropped from 20 m hits the Earth's surface at 19.809088823063014 m/s` followed by the km/h line
-- Check the differences in `velocity_height.py`
-- Stage `velocity_height.py` and commit with the message `Resolve: combine stone and Earth surface`
-- Push changes to remote
+
+16. Use `cat` to confirm the contents of `velocity_height.py`
+17. Run `python velocity_height.py`. You should see `A stone dropped from 20 m hits the Earth's surface at 19.809088823063014 m/s` followed by the km/h line
+18. Check the differences in `velocity_height.py`
+19. Stage `velocity_height.py` and commit with the message `Resolve: combine stone and Earth surface`
+20. Push changes to remote
 
 <details>
 <summary>🔍 Click here for hints! </summary>
@@ -312,9 +323,10 @@ print("A stone dropped from", height, "m hits the Earth's surface at", velocity,
 🔔 **Tell Partner A to pull.**
 
 **Partner A:**
-- Pull the latest changes from `origin/main`
-- View the contents of `velocity_height.py`
-- View the commit graph
+
+21. Pull the latest changes from `origin/main`
+22. View the contents of `velocity_height.py`
+23. View the commit graph
 
 > **Success:** `velocity_height.py` has no conflict markers on either machine. `git push` was accepted. The commit graph shows a new merge commit on `main`.
 
@@ -327,6 +339,7 @@ This time you'll each work on your **own branch** and merge using a **Pull Reque
 **Step 1 — Partner One branches, changes the gravity, opens a PR**
 
 **Partner One:**
+
 - Pull the latest changes from `origin/main`
 - Create and switch to a new branch called `mars`
 - Open `velocity_height.py` for editing
@@ -357,6 +370,7 @@ gravity = 3.73
 **Step 2 — Partner A branches, changes the gravity to a different planet, opens a PR**
 
 **Partner A:**
+
 - Pull the latest changes from `origin/main`
 - Create and switch to a new branch called `moon`
 - Open `velocity_height.py` for editing
