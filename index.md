@@ -1,25 +1,17 @@
---- 
-layout: default 
-title: Readiness Quiz - Intermediate Version Control with Git 
---- 
- 
-# Readiness Quiz - Intermediate Version Control with Git
 
-- This is a self assessment quiz
 
-- It is **not graded**
+## Participant materials
 
-- If the test felt too hard, we recommend taking the [Version Control with Git](https://www.tudelft.nl/library/data-management/trainingen/trainingen-voor-onderzoekers-en/version-control-with-git) at TU Delft
- 
---- 
- 
-<div class="iframe-wrapper">
-  <iframe
-    src="https://tudelft.h5p.com/content/1292811479795180797/embed"
-    allowfullscreen
-    loading="lazy">
-  </iframe>
-</div>
+<ul>
+  {% assign participant_pages = site.pages | where_exp: "page", "page.path contains 'material_for_participants/'" | sort: "path" %}
+  {% for page in participant_pages %}
+  <li><a href="{{ page.url | relative_url }}">{{ page.path | split: "/" | last | escape }}</a></li>
+  {% endfor %}
+  {% assign participant_files = site.static_files | where_exp: "file", "file.path contains '/material_for_participants/'" | sort: "path" %}
+  {% for file in participant_files %}
+  <li><a href="{{ file.url | relative_url }}">{{ file.name | escape }}</a></li>
+  {% endfor %}
+</ul>
 
  
 --- 
